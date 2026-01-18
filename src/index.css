@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&display=swap');
+
+:root {
+  --royal-blue: #0f172a;
+  --gold: #d4af37;
+  --gold-hover: #b5952f;
+  --parchment: #f8f9fa;
+  --text-dark: #1e293b;
+  --text-light: #ffffff;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  margin: 0;
+  font-family: 'Assistant', sans-serif;
+  background-color: var(--royal-blue);
+  color: var(--text-dark);
+  direction: rtl;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+input {
+  font-family: inherit;
+}
